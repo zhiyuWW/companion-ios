@@ -1100,6 +1100,41 @@ final class WorkRoomModel {
         }
     }
 
+    private static func isPCControlIntent(_ text: String) -> Bool {
+        let lower = text.lowercased()
+        let hasPC = lower.contains("电脑") || lower.contains("桌面") || lower.contains("mac") || lower.contains("pc")
+        let hasAction = lower.contains("打开") || lower.contains("启动") || lower.contains("切到") || lower.contains("看看屏幕") || lower.contains("截屏") || lower.contains("帮我开")
+        return hasPC && hasAction
+    }
+
+    /// 通过纯 CEP 透传 `POST /ext/pc_companion/dispatch_task` 在电脑端执行操作并自动展开实时画面。
+    func dispatchPCCompanionTask(_ task: String) async {
+        isThinking = true
+        errorText = nil
+        stageMode = .cuaScreen
+        isStageExpanded = true
+        isCUAActive = true
+        cuaActionLabel = "正在执行电脑指令…"
+        do {
+            let res = try await client.invokeExtensionAction(
+                namespace: "pc_companion",
+                action: "dispatch_task",
+                payload: ["task": .string(task)]
+            )
+            isThinking = false
+            if case .object(let data)? = res.result {
+                let summary = data["summary"]?.stringValue ?? "已在电脑上执行完毕"
+                appendOrUpdateBotMessage(summary, isDelta: false)
+                await pullLatestCUAFrame(force: true)
+            } else {
+                appendOrUpdateBotMessage("已下发到电脑执行", isDelta: false)
+            }
+        } catch {
+            isThinking = false
+            errorText = "电脑操作未完成：\(String(describing: error))"
+        }
+    }
+
     func toggleSpeaker() {
         isSpeakerOn.toggle()
         audio.setSpeakerEnabled(isSpeakerOn)
@@ -1127,6 +1162,10 @@ final class WorkRoomModel {
             thumbnail: attachment?.thumbnail,
             mediaBadge: attachment?.isVideo == true ? attachment?.label : nil
         )
+        if attachment == nil && isPCCompanionAvailable && Self.isPCControlIntent(sendText) {
+            await dispatchPCCompanionTask(sendText)
+            return
+        }
         lastTouchUserText = sendText
         isThinking = true
         liveStateText = "正在思考…"
