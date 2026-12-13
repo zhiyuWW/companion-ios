@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "diary_demo_0001",
+      "title": "今天的记录",
+      "content": "脱敏示例正文",
+      "mood_emoji": "🌤️",
+      "author_role": "user",
+      "created_at_ms": 1799999000000,
+      "updated_at_ms": 1799999500000,
+      "tags_csv": "示例,日常",
+      "weather_label": "晴",
+      "location_label": "示例位置",
+      "image_uri": null,
+      "audio_uri": null,
+      "is_pinned": true,
+      "is_draft": false,
+      "synced_at_ms": 1799999600000,
+      "sync_moment_id": "moment_demo_0001",
+      "unknown_column": "ignored"
+    },
+    {
+      "id": "diary_demo_0002",
+      "title": null,
+      "content": "第二条",
+      "created_at_ms": 1799998000000,
+      "is_draft": true
+    }
+  ],
+  "next_cursor": "1799998000000",
+  "has_more": true
+}

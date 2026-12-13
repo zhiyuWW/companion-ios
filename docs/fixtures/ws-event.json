@@ -1,0 +1,10 @@
+{
+  "type": "presence_update",
+  "event_id": "evt_demo_0001",
+  "data": {
+    "presence": "online",
+    "user_id": "user_demo_0001"
+  },
+  "api_version": "1.0",
+  "server_time": 1799999999
+}

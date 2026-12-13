@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "data": null,
+  "message": "参数已变化，上次开局请求已过期",
+  "code": "mobile_together_request_conflict",
+  "uncertain": false
+}

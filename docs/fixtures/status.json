@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "data": {
+    "api_version": "1.0",
+    "paired": true,
+    "user_id": "user_demo_0001",
+    "connections": {
+      "ws": "idle"
+    },
+    "reality": {
+      "online": true
+    },
+    "location": {
+      "sharing": false,
+      "latitude": null,
+      "longitude": null,
+      "label": null,
+      "updated_at": 0
+    },
+    "device": {
+      "device_name": "iPhone Demo",
+      "platform": "ios",
+      "app_state": "background",
+      "battery_percent": 55.5,
+      "charging": true,
+      "captured_at": 1799999990
+    },
+    "activity": {
+      "app_id": "com.example.other",
+      "app_label": "其他应用",
+      "display_title": null,
+      "category": "social",
+      "app_state": "background",
+      "privacy_mode": "hidden"
+    },
+    "telemetry": {
+      "steps": 1234
+    },
+    "screen": {
+      "streaming": false
+    },
+    "together": {
+      "available": true,
+      "enabled": true,
+      "running": false,
+      "execution": "v2_native",
+      "ready": true,
+      "modes": [
+        "call",
+        "watch",
+        "novel",
+        "work"
+      ],
+      "reason": null,
+      "blockers": [],
+      "capabilities": {
+        "chat": {
+          "available": true
+        },
+        "work": {
+          "available": true
+        },
+        "novel": {
+          "available": true
+        },
+        "invite": {
+          "available": true
+        },
+        "join": {
+          "available": true
+        }
+      }
+    },
+    "games": {
+      "available": true,
+      "ready": true,
+      "games": [
+        "tictactoe",
+        "gomoku",
+        "pig_dice"
+      ],
+      "blockers": []
+    },
+    "capabilities": {
+      "room": true,
+      "call": true,
+      "watch": true,
+      "novel": true,
+      "work": true,
+      "invite": true,
+      "join": true,
+      "location": true,
+      "telemetry": true,
+      "activity": true,
+      "screen_upload": true,
+      "games": true
+    }
+  },
+  "message": null,
+  "code": null,
+  "uncertain": false
+}

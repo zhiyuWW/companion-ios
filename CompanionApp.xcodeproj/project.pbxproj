@@ -1,0 +1,880 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B4E5F6A7C8D9011223344557 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E5F6A7C8D9011223344556 /* AppRouter.swift */; };
+		CA5100000000000000000002 /* PairingQRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5100000000000000000001 /* PairingQRScannerView.swift */; };
+		CA5100000000000000000004 /* RouteAutoSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5100000000000000000003 /* RouteAutoSelector.swift */; };
+		CA5300000000000000000002 /* BackgroundRefreshCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5300000000000000000001 /* BackgroundRefreshCoordinator.swift */; };
+		CA5300000000000000000004 /* BackgroundRefreshGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5300000000000000000003 /* BackgroundRefreshGuideView.swift */; };
+		CA6600000000000000000002 /* CEPExtensionsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6600000000000000000001 /* CEPExtensionsHubView.swift */; };
+		CA5400000000000000000002 /* EventsStreamController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5400000000000000000001 /* EventsStreamController.swift */; };
+		CA0000000000000000000F7 /* AppIconSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E7 /* AppIconSettingsView.swift */; };
+		CA0000000000000000000F8 /* ThemeSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E8 /* ThemeSettingsView.swift */; };
+		CA0000000000000000000F9 /* LocationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E9 /* LocationSettingsView.swift */; };
+		CA00000000000000000D1A /* DiagnosticsExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000D1B /* DiagnosticsExport.swift */; };
+		A1B2C3D4E5F60718293A4B5D /* LocationShareController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A4B5C /* LocationShareController.swift */; };
+		CA0000000000000000000FA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000EA /* Assets.xcassets */; };
+		CA00000000000000000000FB /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000EB /* PrivacyInfo.xcprivacy */; };
+		CA0000000000000000000F1 /* NotificationCenterAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E1 /* NotificationCenterAdapter.swift */; };
+		CA0000000000000000000F2 /* NotificationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E2 /* NotificationModel.swift */; };
+		CA0000000000000000000F3 /* NotificationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E3 /* NotificationSettingsView.swift */; };
+		CA0000000000000000000F4 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E4 /* AboutView.swift */; };
+		CA0000000000000000000F5 /* SearchCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E5 /* SearchCatalog.swift */; };
+		CA0000000000000000000F6 /* GlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000E6 /* GlobalSearchView.swift */; };
+		CA000000000000000000009C /* MapStageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000009B /* MapStageModel.swift */; };
+		CA000000000000000000009E /* MapStageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000009D /* MapStageView.swift */; };
+		CA00000000000000000000B2 /* MapPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000B1 /* MapPanels.swift */; };
+		CA00000000000000000000E2 /* SavedPlacesPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000E1 /* SavedPlacesPanelView.swift */; };
+		CA00000000000000000000E4 /* SystemReverseGeocoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000E3 /* SystemReverseGeocoder.swift */; };
+		CA00000000000000000000D2 /* WatchPictureInPictureController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000D1 /* WatchPictureInPictureController.swift */; };
+		CA00000000000000000000C2 /* IndoorFloorplanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000C1 /* IndoorFloorplanView.swift */; };		CA000000000000000000000A /* CompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000000D /* CompanionApp.swift */; };
+		CA000000000000000000000B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000000E /* RootView.swift */; };
+		CA0000000000000000000020 /* KeychainTokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000028 /* KeychainTokenStore.swift */; };
+		CA0000000000000000000021 /* GatewayConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000029 /* GatewayConfig.swift */; };
+		CA0000000000000000000022 /* GatewayErrorText.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000002A /* GatewayErrorText.swift */; };
+		CA00000000000000000000FC /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000EC /* DesignTokens.swift */; };
+		CA00000000000000000000F1 /* AppCapabilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000F2 /* AppCapabilities.swift */; };
+		CA0000000000000000000023 /* PairingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000002B /* PairingModel.swift */; };
+		CA0000000000000000000024 /* PairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000002C /* PairingView.swift */; };
+		CA00000000000000000000FD /* LanDiscoveryBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000FE /* LanDiscoveryBrowser.swift */; };
+		CA0000000000000000000025 /* HomeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000002D /* HomeModel.swift */; };
+		CA0000000000000000000026 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000002E /* HomeView.swift */; };
+		CA00000000000000000000C11 /* GameRoomWebModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000C1R1 /* GameRoomWebModel.swift */; };
+		CA00000000000000000000C12 /* GameRoomWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000C1R2 /* GameRoomWebView.swift */; };
+		CA00000000000000000000C13 /* HomeCompanionAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000C1R3 /* HomeCompanionAvatarView.swift */; };
+		CA00000000000000000000C14 /* HomeWallpaperBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000C1R4 /* HomeWallpaperBackground.swift */; };
+		CA00000000000000000000A1 /* HomePresenceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000A3 /* HomePresenceView.swift */; };
+		CA00000000000000000000A2 /* HomeQuickSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000A4 /* HomeQuickSheet.swift */; };
+		CA0000000000000000000CB1 /* PrivacyPreviewPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000CA1 /* PrivacyPreviewPanelView.swift */; };
+		CA0000000000000000000CD1 /* TravelPlanPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000CC1 /* TravelPlanPanelView.swift */; };
+		CA5600000000000000000002 /* NotebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5600000000000000000001 /* NotebookView.swift */; };
+		CA6500000000000000000002 /* StandByCompanionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6500000000000000000001 /* StandByCompanionView.swift */; };
+		CA6500000000000000000004 /* MomentVoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6500000000000000000003 /* MomentVoiceRecorder.swift */; };
+		CA5600000000000000000004 /* LifeSignalsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5600000000000000000003 /* LifeSignalsController.swift */; };
+		CA5600000000000000000006 /* GameStatsSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5600000000000000000005 /* GameStatsSupport.swift */; };
+		CA5700000000000000000002 /* PersistenceTrioSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000001 /* PersistenceTrioSupport.swift */; };
+		CA5700000000000000000004 /* CompanionAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5700000000000000000003 /* CompanionAppIntents.swift */; };
+		CA0000000000000000000060 /* SettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000062 /* SettingsModel.swift */; };
+		CA0000000000000000000061 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000063 /* SettingsView.swift */; };
+		CA0000000000000000000040 /* GameLobbyModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000042 /* GameLobbyModel.swift */; };
+		CA0000000000000000000041 /* GameLobbyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000043 /* GameLobbyView.swift */; };
+		D1E2F3A4B5C60718293A4B5C /* HapticEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A4B5C60718293A4B5E /* HapticEngine.swift */; };
+		CA6700000000000000000002 /* PowerMotionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6700000000000000000001 /* PowerMotionController.swift */; };
+		CA6800000000000000000002 /* CEPEcosystemStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6800000000000000000001 /* CEPEcosystemStore.swift */; };
+		CA6900000000000000000002 /* DotMatrixAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA6900000000000000000001 /* DotMatrixAvatarView.swift */; };
+		D1E2F3A4B5C60718293A4B5D /* GameEmblemBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E2F3A4B5C60718293A4B5F /* GameEmblemBadge.swift */; };
+		CA0000000000000000000050 /* NativeGameBoardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000046 /* NativeGameBoardModel.swift */; };
+		CA0000000000000000000051 /* NativeGameBoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000047 /* NativeGameBoardView.swift */; };
+		CA0000000000000000000011 /* CompanionKit in Frameworks */ = {isa = PBXBuildFile; productRef = CA0000000000000000000013 /* CompanionKit */; };
+		CA0000000000000000000070 /* CallAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000075 /* CallAudioEngine.swift */; };
+		CA0000000000000000000071 /* CallModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000076 /* CallModel.swift */; };
+		CA0000000000000000000072 /* CallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000077 /* CallView.swift */; };
+		CA0000000000000000000090 /* CallCameraFrameSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000092 /* CallCameraFrameSource.swift */; };
+		CA0000000000000000000091 /* CallSpeechFallback.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000093 /* CallSpeechFallback.swift */; };
+		CA00000000000000000000080 /* WatchTogetherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000086 /* WatchTogetherModel.swift */; };
+		CA00000000000000000000081 /* WatchTogetherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000087 /* WatchTogetherView.swift */; };
+		CA00000000000000000000082 /* WorkRoomModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000088 /* WorkRoomModel.swift */; };
+		CA00000000000000000000083 /* WorkRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA00000000000000000000089 /* WorkRoomView.swift */; };
+		CA00000000000000000000084 /* ReadTogetherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000008A /* ReadTogetherModel.swift */; };
+		CA00000000000000000000085 /* ReadTogetherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000008B /* ReadTogetherView.swift */; };
+		CA0000000000000000000220 /* ReaderSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000221 /* ReaderSettingsSheet.swift */; };
+		CA0000000000000000000B4 /* HealthKitReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000A1 /* HealthKitReader.swift */; };
+		CA0000000000000000000B5 /* HealthModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000A2 /* HealthModel.swift */; };
+		CA0000000000000000000B6 /* HealthSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000A3 /* HealthSummaryView.swift */; };
+		CA0000000000000000000C7 /* AuthedImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000C1 /* AuthedImageLoader.swift */; };
+		CA0000000000000000000D7 /* ModerationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000D1 /* ModerationStore.swift */; };
+		CA0000000000000000000C8 /* HealthSnapshotFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000C2 /* HealthSnapshotFileStore.swift */; };
+		CA0000000000000000000C9 /* HealthUploadService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000C3 /* HealthUploadService.swift */; };
+		CA000000000000000000020E /* CompanionWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000020A /* CompanionWidget.swift */; };
+		CA000000000000000000020F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000020C /* PrivacyInfo.xcprivacy */; };
+		CA0000000000000000000210 /* CompanionKit in Frameworks */ = {isa = PBXBuildFile; productRef = CA0000000000000000000211 /* CompanionKit */; };
+		CA0000000000000000000213 /* CompanionWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000202 /* CompanionWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CA0000000000000000000218 /* WidgetSharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000217 /* WidgetSharedStore.swift */; };
+		CA0000000000000000000231 /* CompanionLiveActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000230 /* CompanionLiveActivityAttributes.swift */; };
+		CA0000000000000000000232 /* CompanionLiveActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000230 /* CompanionLiveActivityAttributes.swift */; };
+		CA0000000000000000000234 /* LiveActivityCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000233 /* LiveActivityCoordinator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B4E5F6A7C8D9011223344556 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		CA5100000000000000000001 /* PairingQRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingQRScannerView.swift; sourceTree = "<group>"; };
+		CA5100000000000000000003 /* RouteAutoSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteAutoSelector.swift; sourceTree = "<group>"; };
+		CA5300000000000000000001 /* BackgroundRefreshCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRefreshCoordinator.swift; sourceTree = "<group>"; };
+		CA5300000000000000000003 /* BackgroundRefreshGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRefreshGuideView.swift; sourceTree = "<group>"; };
+		CA6600000000000000000001 /* CEPExtensionsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CEPExtensionsHubView.swift; sourceTree = "<group>"; };
+		CA5400000000000000000001 /* EventsStreamController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsStreamController.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E7 /* AppIconSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconSettingsView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E8 /* ThemeSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeSettingsView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E9 /* LocationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationSettingsView.swift; sourceTree = "<group>"; };
+		CA00000000000000000D1B /* DiagnosticsExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsExport.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A4B5C /* LocationShareController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationShareController.swift; sourceTree = "<group>"; };
+		CA0000000000000000000EA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CA00000000000000000000EB /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CA0000000000000000000E1 /* NotificationCenterAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationCenterAdapter.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E2 /* NotificationModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E3 /* NotificationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E4 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E5 /* SearchCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchCatalog.swift; sourceTree = "<group>"; };
+		CA0000000000000000000E6 /* GlobalSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalSearchView.swift; sourceTree = "<group>"; };
+		CA000000000000000000009B /* MapStageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapStageModel.swift; sourceTree = "<group>"; };
+		CA000000000000000000009D /* MapStageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapStageView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000B1 /* MapPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPanels.swift; sourceTree = "<group>"; };
+		CA00000000000000000000E1 /* SavedPlacesPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedPlacesPanelView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000E3 /* SystemReverseGeocoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemReverseGeocoder.swift; sourceTree = "<group>"; };
+		CA00000000000000000000D1 /* WatchPictureInPictureController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchPictureInPictureController.swift; sourceTree = "<group>"; };
+		CA00000000000000000000C1 /* IndoorFloorplanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndoorFloorplanView.swift; sourceTree = "<group>"; };		CA0000000000000000000006 /* CompanionApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CompanionApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA000000000000000000000D /* CompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionApp.swift; sourceTree = "<group>"; };
+		CA000000000000000000000E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000028 /* KeychainTokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainTokenStore.swift; sourceTree = "<group>"; };
+		CA0000000000000000000029 /* GatewayConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewayConfig.swift; sourceTree = "<group>"; };
+		CA000000000000000000002A /* GatewayErrorText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewayErrorText.swift; sourceTree = "<group>"; };
+		CA00000000000000000000EC /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		CA000000000000000000002B /* PairingModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingModel.swift; sourceTree = "<group>"; };
+		CA000000000000000000002C /* PairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PairingView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000FE /* LanDiscoveryBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanDiscoveryBrowser.swift; sourceTree = "<group>"; };
+		CA00000000000000000000F2 /* AppCapabilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCapabilities.swift; sourceTree = "<group>"; };
+		CA000000000000000000002D /* HomeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeModel.swift; sourceTree = "<group>"; };
+		CA000000000000000000002E /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000C1R1 /* GameRoomWebModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRoomWebModel.swift; sourceTree = "<group>"; };
+		CA00000000000000000000C1R2 /* GameRoomWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRoomWebView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000C1R3 /* HomeCompanionAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCompanionAvatarView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000C1R4 /* HomeWallpaperBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWallpaperBackground.swift; sourceTree = "<group>"; };
+		CA00000000000000000000A3 /* HomePresenceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePresenceView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000A4 /* HomeQuickSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeQuickSheet.swift; sourceTree = "<group>"; };
+		CA0000000000000000000CA1 /* PrivacyPreviewPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPreviewPanelView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000CC1 /* TravelPlanPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelPlanPanelView.swift; sourceTree = "<group>"; };
+		CA5600000000000000000001 /* NotebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookView.swift; sourceTree = "<group>"; };
+		CA6500000000000000000001 /* StandByCompanionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StandByCompanionView.swift; sourceTree = "<group>"; };
+		CA6500000000000000000003 /* MomentVoiceRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MomentVoiceRecorder.swift; sourceTree = "<group>"; };
+		CA5600000000000000000003 /* LifeSignalsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifeSignalsController.swift; sourceTree = "<group>"; };
+		CA5600000000000000000005 /* GameStatsSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStatsSupport.swift; sourceTree = "<group>"; };
+		CA5700000000000000000001 /* PersistenceTrioSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceTrioSupport.swift; sourceTree = "<group>"; };
+		CA5700000000000000000003 /* CompanionAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionAppIntents.swift; sourceTree = "<group>"; };
+		CA0000000000000000000062 /* SettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000063 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000042 /* GameLobbyModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLobbyModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000043 /* GameLobbyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLobbyView.swift; sourceTree = "<group>"; };
+		D1E2F3A4B5C60718293A4B5E /* HapticEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticEngine.swift; sourceTree = "<group>"; };
+		CA6700000000000000000001 /* PowerMotionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerMotionController.swift; sourceTree = "<group>"; };
+		CA6800000000000000000001 /* CEPEcosystemStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CEPEcosystemStore.swift; sourceTree = "<group>"; };
+		CA6900000000000000000001 /* DotMatrixAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DotMatrixAvatarView.swift; sourceTree = "<group>"; };
+		D1E2F3A4B5C60718293A4B5F /* GameEmblemBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEmblemBadge.swift; sourceTree = "<group>"; };
+		CA0000000000000000000046 /* NativeGameBoardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeGameBoardModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000047 /* NativeGameBoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeGameBoardView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CA0000000000000000000075 /* CallAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallAudioEngine.swift; sourceTree = "<group>"; };
+		CA0000000000000000000076 /* CallModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000077 /* CallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000092 /* CallCameraFrameSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCameraFrameSource.swift; sourceTree = "<group>"; };
+		CA0000000000000000000093 /* CallSpeechFallback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallSpeechFallback.swift; sourceTree = "<group>"; };
+		CA00000000000000000000086 /* WatchTogetherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTogetherModel.swift; sourceTree = "<group>"; };
+		CA00000000000000000000087 /* WatchTogetherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTogetherView.swift; sourceTree = "<group>"; };
+		CA00000000000000000000088 /* WorkRoomModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkRoomModel.swift; sourceTree = "<group>"; };
+		CA00000000000000000000089 /* WorkRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkRoomView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000008A /* ReadTogetherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadTogetherModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000008B /* ReadTogetherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadTogetherView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000221 /* ReaderSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSettingsSheet.swift; sourceTree = "<group>"; };
+		CA0000000000000000000A1 /* HealthKitReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitReader.swift; sourceTree = "<group>"; };
+		CA0000000000000000000A2 /* HealthModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthModel.swift; sourceTree = "<group>"; };
+		CA0000000000000000000A3 /* HealthSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSummaryView.swift; sourceTree = "<group>"; };
+		CA0000000000000000000C1 /* AuthedImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthedImageLoader.swift; sourceTree = "<group>"; };
+		CA0000000000000000000D1 /* ModerationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModerationStore.swift; sourceTree = "<group>"; };
+		CA0000000000000000000C2 /* HealthSnapshotFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSnapshotFileStore.swift; sourceTree = "<group>"; };
+		CA0000000000000000000C3 /* HealthUploadService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthUploadService.swift; sourceTree = "<group>"; };
+		CA0000000000000000000202 /* CompanionWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CompanionWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA000000000000000000020A /* CompanionWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionWidget.swift; sourceTree = "<group>"; };
+		CA000000000000000000020B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CA000000000000000000020C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CA000000000000000000020D /* CompanionWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CompanionWidget.entitlements; sourceTree = "<group>"; };
+		CA0000000000000000000217 /* WidgetSharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSharedStore.swift; sourceTree = "<group>"; };
+		CA0000000000000000000230 /* CompanionLiveActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionLiveActivityAttributes.swift; sourceTree = "<group>"; };
+		CA0000000000000000000233 /* LiveActivityCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityCoordinator.swift; sourceTree = "<group>"; };
+		CA0000000000000000000219 /* CompanionApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CompanionApp.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXContainerItemProxy section */
+		CA0000000000000000000215 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CA0000000000000000000201;
+			remoteInfo = CompanionWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CA0000000000000000000212 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CA0000000000000000000213 /* CompanionWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CA0000000000000000000214 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CA0000000000000000000201 /* CompanionWidget */;
+			targetProxy = CA0000000000000000000215 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CA0000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA0000000000000000000011 /* CompanionKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA0000000000000000000204 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA0000000000000000000210 /* CompanionKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000004 /* CompanionApp */,
+				CA0000000000000000000209 /* CompanionWidget */,
+				CA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000004 /* CompanionApp */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000000D /* CompanionApp.swift */,
+				CA000000000000000000000E /* RootView.swift */,
+				CA000000000000000000002F /* Security */,
+				CA0000000000000000000030 /* Settings */,
+				CA0000000000000000000031 /* Shared */,
+				CA0000000000000000000032 /* Pairing */,
+				CA0000000000000000000033 /* Home */,
+				CA0000000000000000000044 /* Game */,
+				CA0000000000000000000078 /* Call */,
+				CA000000000000000000008C /* Together */,
+				CA000000000000000000009A /* Map */,
+				CA0000000000000000000E0 /* System */,
+				CA0000000000000000000A0 /* Health */,
+				CA0000000000000000000216 /* Widget */,
+				CA0000000000000000000EA /* Assets.xcassets */,
+				CA00000000000000000000EB /* PrivacyInfo.xcprivacy */,
+				CA0000000000000000000219 /* CompanionApp.entitlements */,
+				CA0000000000000000000010 /* Info.plist */,
+			);
+			path = CompanionApp;
+			sourceTree = "<group>";
+		};
+		CA000000000000000000002F /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000028 /* KeychainTokenStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000030 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000029 /* GatewayConfig.swift */,
+				CA0000000000000000000062 /* SettingsModel.swift */,
+				CA0000000000000000000063 /* SettingsView.swift */,
+				CA5300000000000000000003 /* BackgroundRefreshGuideView.swift */,
+				CA6600000000000000000001 /* CEPExtensionsHubView.swift */,
+				CA00000000000000000D1B /* DiagnosticsExport.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000031 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000002A /* GatewayErrorText.swift */,
+				CA00000000000000000000EC /* DesignTokens.swift */,
+				CA0000000000000000000C1 /* AuthedImageLoader.swift */,
+				CA0000000000000000000D1 /* ModerationStore.swift */,
+				CA00000000000000000000F2 /* AppCapabilities.swift */,
+				CA5700000000000000000001 /* PersistenceTrioSupport.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000032 /* Pairing */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000002B /* PairingModel.swift */,
+				CA000000000000000000002C /* PairingView.swift */,
+				CA5100000000000000000001 /* PairingQRScannerView.swift */,
+				CA00000000000000000000FE /* LanDiscoveryBrowser.swift */,
+			);
+			path = Pairing;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000033 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000002D /* HomeModel.swift */,
+				CA000000000000000000002E /* HomeView.swift */,
+				CA00000000000000000000C1R3 /* HomeCompanionAvatarView.swift */,
+				CA00000000000000000000C1R4 /* HomeWallpaperBackground.swift */,
+				CA00000000000000000000A3 /* HomePresenceView.swift */,
+				CA00000000000000000000A4 /* HomeQuickSheet.swift */,
+				CA0000000000000000000CA1 /* PrivacyPreviewPanelView.swift */,
+				CA0000000000000000000CC1 /* TravelPlanPanelView.swift */,
+				CA5600000000000000000001 /* NotebookView.swift */,
+				CA6500000000000000000001 /* StandByCompanionView.swift */,
+				CA6500000000000000000003 /* MomentVoiceRecorder.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000044 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000042 /* GameLobbyModel.swift */,
+				CA0000000000000000000043 /* GameLobbyView.swift */,
+				CA5600000000000000000005 /* GameStatsSupport.swift */,
+				CA00000000000000000000C1R1 /* GameRoomWebModel.swift */,
+				CA00000000000000000000C1R2 /* GameRoomWebView.swift */,
+				CA0000000000000000000046 /* NativeGameBoardModel.swift */,
+				CA0000000000000000000047 /* NativeGameBoardView.swift */,
+				D1E2F3A4B5C60718293A4B5F /* GameEmblemBadge.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000078 /* Call */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000075 /* CallAudioEngine.swift */,
+				CA0000000000000000000092 /* CallCameraFrameSource.swift */,
+				CA0000000000000000000076 /* CallModel.swift */,
+				CA0000000000000000000093 /* CallSpeechFallback.swift */,
+				CA0000000000000000000077 /* CallView.swift */,
+			);
+			path = Call;
+			sourceTree = "<group>";
+		};
+		CA000000000000000000008C /* Together */ = {
+			isa = PBXGroup;
+			children = (
+				CA00000000000000000000086 /* WatchTogetherModel.swift */,
+				CA00000000000000000000087 /* WatchTogetherView.swift */,
+				CA00000000000000000000D1 /* WatchPictureInPictureController.swift */,
+				CA00000000000000000000088 /* WorkRoomModel.swift */,
+				CA00000000000000000000089 /* WorkRoomView.swift */,
+				CA6900000000000000000001 /* DotMatrixAvatarView.swift */,
+				CA0000000000000000000008A /* ReadTogetherModel.swift */,
+				CA0000000000000000000008B /* ReadTogetherView.swift */,
+				CA0000000000000000000221 /* ReaderSettingsSheet.swift */,
+			);
+			path = Together;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000006 /* CompanionApp.app */,
+				CA0000000000000000000202 /* CompanionWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CA000000000000000000009A /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000009B /* MapStageModel.swift */,
+				CA000000000000000000009D /* MapStageView.swift */,
+				CA00000000000000000000B1 /* MapPanels.swift */,
+				CA00000000000000000000E1 /* SavedPlacesPanelView.swift */,
+				CA00000000000000000000E3 /* SystemReverseGeocoder.swift */,
+				CA00000000000000000000C1 /* IndoorFloorplanView.swift */,			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000E0 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000E1 /* NotificationCenterAdapter.swift */,
+				CA0000000000000000000E2 /* NotificationModel.swift */,
+				CA0000000000000000000E3 /* NotificationSettingsView.swift */,
+				CA0000000000000000000E4 /* AboutView.swift */,
+				CA0000000000000000000E5 /* SearchCatalog.swift */,
+				CA0000000000000000000E6 /* GlobalSearchView.swift */,
+				CA0000000000000000000E7 /* AppIconSettingsView.swift */,
+				CA0000000000000000000E8 /* ThemeSettingsView.swift */,
+				CA0000000000000000000E9 /* LocationSettingsView.swift */,
+				A1B2C3D4E5F60718293A4B5C /* LocationShareController.swift */,
+				D1E2F3A4B5C60718293A4B5E /* HapticEngine.swift */,
+				CA6700000000000000000001 /* PowerMotionController.swift */,
+				CA6800000000000000000001 /* CEPEcosystemStore.swift */,
+				CA0000000000000000000233 /* LiveActivityCoordinator.swift */,
+				B4E5F6A7C8D9011223344556 /* AppRouter.swift */,
+				CA5100000000000000000003 /* RouteAutoSelector.swift */,
+				CA5300000000000000000001 /* BackgroundRefreshCoordinator.swift */,
+				CA5400000000000000000001 /* EventsStreamController.swift */,
+				CA5600000000000000000003 /* LifeSignalsController.swift */,
+				CA5700000000000000000003 /* CompanionAppIntents.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000A0 /* Health */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000A1 /* HealthKitReader.swift */,
+				CA0000000000000000000A2 /* HealthModel.swift */,
+				CA0000000000000000000A3 /* HealthSummaryView.swift */,
+				CA0000000000000000000C2 /* HealthSnapshotFileStore.swift */,
+				CA0000000000000000000C3 /* HealthUploadService.swift */,
+			);
+			path = Health;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000216 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				CA0000000000000000000217 /* WidgetSharedStore.swift */,
+				CA0000000000000000000230 /* CompanionLiveActivityAttributes.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		CA0000000000000000000209 /* CompanionWidget */ = {
+			isa = PBXGroup;
+			children = (
+				CA000000000000000000020A /* CompanionWidget.swift */,
+				CA000000000000000000020B /* Info.plist */,
+				CA000000000000000000020C /* PrivacyInfo.xcprivacy */,
+				CA000000000000000000020D /* CompanionWidget.entitlements */,
+			);
+			path = CompanionWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CA0000000000000000000005 /* CompanionApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA000000000000000000001B /* Build configuration list for PBXNativeTarget "CompanionApp" */;
+			buildPhases = (
+				CA0000000000000000000007 /* Sources */,
+				CA0000000000000000000008 /* Frameworks */,
+				CA0000000000000000000009 /* Resources */,
+				CA0000000000000000000212 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA0000000000000000000214 /* PBXTargetDependency */,
+			);
+			name = CompanionApp;
+			packageProductDependencies = (
+				CA0000000000000000000013 /* CompanionKit */,
+			);
+			productName = CompanionApp;
+			productReference = CA0000000000000000000006 /* CompanionApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CA0000000000000000000201 /* CompanionWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA0000000000000000000206 /* Build configuration list for PBXNativeTarget "CompanionWidget" */;
+			buildPhases = (
+				CA0000000000000000000203 /* Sources */,
+				CA0000000000000000000204 /* Frameworks */,
+				CA0000000000000000000205 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CompanionWidget;
+			packageProductDependencies = (
+				CA0000000000000000000211 /* CompanionKit */,
+			);
+			productName = CompanionWidget;
+			productReference = CA0000000000000000000202 /* CompanionWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					CA0000000000000000000005 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					CA0000000000000000000201 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = CA000000000000000000001A /* Build configuration list for PBXProject "CompanionApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CA0000000000000000000002;
+			packageReferences = (
+				CA0000000000000000000012 /* XCLocalSwiftPackageReference "CompanionKit" */,
+			);
+			productRefGroup = CA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CA0000000000000000000005 /* CompanionApp */,
+				CA0000000000000000000201 /* CompanionWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CA0000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA0000000000000000000FA /* Assets.xcassets in Resources */,
+				CA00000000000000000000FB /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA0000000000000000000205 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA000000000000000000020F /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CA0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA0000000000000000000F7 /* AppIconSettingsView.swift in Sources */,
+				CA0000000000000000000F8 /* ThemeSettingsView.swift in Sources */,
+				CA0000000000000000000F9 /* LocationSettingsView.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5D /* LocationShareController.swift in Sources */,
+				CA000000000000000000000A /* CompanionApp.swift in Sources */,
+				CA000000000000000000000B /* RootView.swift in Sources */,
+				CA0000000000000000000020 /* KeychainTokenStore.swift in Sources */,
+				CA0000000000000000000021 /* GatewayConfig.swift in Sources */,
+				CA0000000000000000000022 /* GatewayErrorText.swift in Sources */,
+				CA00000000000000000000FC /* DesignTokens.swift in Sources */,
+				CA00000000000000000000F1 /* AppCapabilities.swift in Sources */,
+				CA0000000000000000000023 /* PairingModel.swift in Sources */,
+				CA0000000000000000000024 /* PairingView.swift in Sources */,
+				CA00000000000000000000FD /* LanDiscoveryBrowser.swift in Sources */,
+				CA0000000000000000000025 /* HomeModel.swift in Sources */,
+				CA0000000000000000000026 /* HomeView.swift in Sources */,
+				CA00000000000000000000C11 /* GameRoomWebModel.swift in Sources */,
+				CA00000000000000000000C12 /* GameRoomWebView.swift in Sources */,
+				CA00000000000000000000C13 /* HomeCompanionAvatarView.swift in Sources */,
+				CA00000000000000000000C14 /* HomeWallpaperBackground.swift in Sources */,
+				CA00000000000000000000A1 /* HomePresenceView.swift in Sources */,
+				CA00000000000000000000A2 /* HomeQuickSheet.swift in Sources */,
+				CA0000000000000000000CB1 /* PrivacyPreviewPanelView.swift in Sources */,
+				CA0000000000000000000CD1 /* TravelPlanPanelView.swift in Sources */,
+				CA5600000000000000000002 /* NotebookView.swift in Sources */,
+				CA6500000000000000000002 /* StandByCompanionView.swift in Sources */,
+				CA6500000000000000000004 /* MomentVoiceRecorder.swift in Sources */,
+				CA5600000000000000000004 /* LifeSignalsController.swift in Sources */,
+				CA5600000000000000000006 /* GameStatsSupport.swift in Sources */,
+				CA5700000000000000000002 /* PersistenceTrioSupport.swift in Sources */,
+				CA5700000000000000000004 /* CompanionAppIntents.swift in Sources */,
+				CA0000000000000000000060 /* SettingsModel.swift in Sources */,
+				CA0000000000000000000061 /* SettingsView.swift in Sources */,
+				CA00000000000000000D1A /* DiagnosticsExport.swift in Sources */,
+				CA0000000000000000000040 /* GameLobbyModel.swift in Sources */,
+				CA0000000000000000000050 /* NativeGameBoardModel.swift in Sources */,
+				CA0000000000000000000051 /* NativeGameBoardView.swift in Sources */,
+				CA0000000000000000000041 /* GameLobbyView.swift in Sources */,
+				D1E2F3A4B5C60718293A4B5C /* HapticEngine.swift in Sources */,
+				CA6700000000000000000002 /* PowerMotionController.swift in Sources */,
+				CA6800000000000000000002 /* CEPEcosystemStore.swift in Sources */,
+				CA6900000000000000000002 /* DotMatrixAvatarView.swift in Sources */,
+				D1E2F3A4B5C60718293A4B5D /* GameEmblemBadge.swift in Sources */,
+				CA0000000000000000000070 /* CallAudioEngine.swift in Sources */,
+				CA0000000000000000000090 /* CallCameraFrameSource.swift in Sources */,
+				CA0000000000000000000071 /* CallModel.swift in Sources */,
+				CA0000000000000000000091 /* CallSpeechFallback.swift in Sources */,
+				CA0000000000000000000072 /* CallView.swift in Sources */,
+				CA00000000000000000000080 /* WatchTogetherModel.swift in Sources */,
+				CA00000000000000000000081 /* WatchTogetherView.swift in Sources */,
+				CA00000000000000000000D2 /* WatchPictureInPictureController.swift in Sources */,
+				CA00000000000000000000082 /* WorkRoomModel.swift in Sources */,
+				CA00000000000000000000083 /* WorkRoomView.swift in Sources */,
+				CA00000000000000000000084 /* ReadTogetherModel.swift in Sources */,
+				CA00000000000000000000085 /* ReadTogetherView.swift in Sources */,
+				CA0000000000000000000220 /* ReaderSettingsSheet.swift in Sources */,
+				CA000000000000000000009C /* MapStageModel.swift in Sources */,
+				CA000000000000000000009E /* MapStageView.swift in Sources */,
+				CA00000000000000000000B2 /* MapPanels.swift in Sources */,
+				CA00000000000000000000E2 /* SavedPlacesPanelView.swift in Sources */,
+				CA00000000000000000000E4 /* SystemReverseGeocoder.swift in Sources */,
+				CA00000000000000000000C2 /* IndoorFloorplanView.swift in Sources */,
+				CA0000000000000000000F1 /* NotificationCenterAdapter.swift in Sources */,
+				CA0000000000000000000F2 /* NotificationModel.swift in Sources */,
+				CA0000000000000000000F3 /* NotificationSettingsView.swift in Sources */,
+				CA0000000000000000000F4 /* AboutView.swift in Sources */,
+				CA0000000000000000000F5 /* SearchCatalog.swift in Sources */,
+				CA0000000000000000000F6 /* GlobalSearchView.swift in Sources */,
+				CA0000000000000000000B4 /* HealthKitReader.swift in Sources */,
+				CA0000000000000000000B5 /* HealthModel.swift in Sources */,
+				CA0000000000000000000B6 /* HealthSummaryView.swift in Sources */,
+				CA0000000000000000000C7 /* AuthedImageLoader.swift in Sources */,
+				CA0000000000000000000D7 /* ModerationStore.swift in Sources */,
+				CA0000000000000000000C8 /* HealthSnapshotFileStore.swift in Sources */,
+				CA0000000000000000000C9 /* HealthUploadService.swift in Sources */,
+				B4E5F6A7C8D9011223344557 /* AppRouter.swift in Sources */,
+				CA5100000000000000000002 /* PairingQRScannerView.swift in Sources */,
+				CA5100000000000000000004 /* RouteAutoSelector.swift in Sources */,
+				CA5300000000000000000002 /* BackgroundRefreshCoordinator.swift in Sources */,
+				CA5300000000000000000004 /* BackgroundRefreshGuideView.swift in Sources */,
+				CA6600000000000000000002 /* CEPExtensionsHubView.swift in Sources */,
+				CA5400000000000000000002 /* EventsStreamController.swift in Sources */,
+				CA0000000000000000000218 /* WidgetSharedStore.swift in Sources */,
+				CA0000000000000000000231 /* CompanionLiveActivityAttributes.swift in Sources */,
+				CA0000000000000000000234 /* LiveActivityCoordinator.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA0000000000000000000203 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA000000000000000000020E /* CompanionWidget.swift in Sources */,
+				CA0000000000000000000232 /* CompanionLiveActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CA000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CA000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.2;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CA000000000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = CompanionApp/CompanionApp.entitlements;
+				INFOPLIST_FILE = CompanionApp/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.companion.space.CompanionApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CA000000000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				CODE_SIGN_ENTITLEMENTS = CompanionApp/CompanionApp.entitlements;
+				INFOPLIST_FILE = CompanionApp/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.companion.space.CompanionApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CA0000000000000000000207 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = CompanionWidget/CompanionWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CompanionWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.companion.space.CompanionApp.CompanionWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CA0000000000000000000208 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = CompanionWidget/CompanionWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CompanionWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.companion.space.CompanionApp.CompanionWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CA000000000000000000001A /* Build configuration list for PBXProject "CompanionApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA000000000000000000001C /* Debug */,
+				CA000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA000000000000000000001B /* Build configuration list for PBXNativeTarget "CompanionApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA000000000000000000001E /* Debug */,
+				CA000000000000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CA0000000000000000000206 /* Build configuration list for PBXNativeTarget "CompanionWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA0000000000000000000207 /* Debug */,
+				CA0000000000000000000208 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		CA0000000000000000000012 /* XCLocalSwiftPackageReference "CompanionKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CompanionKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CA0000000000000000000013 /* CompanionKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA0000000000000000000012 /* XCLocalSwiftPackageReference "CompanionKit" */;
+			productName = CompanionKit;
+		};
+		CA0000000000000000000211 /* CompanionKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CA0000000000000000000012 /* XCLocalSwiftPackageReference "CompanionKit" */;
+			productName = CompanionKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CA0000000000000000000001 /* Project object */;
+}

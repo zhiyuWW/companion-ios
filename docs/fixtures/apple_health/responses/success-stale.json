@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "data": {
+    "accepted": false,
+    "days_written": 0,
+    "days_rejected": [
+      {
+        "date": "2026-12-07",
+        "reason": "stale_captured_at"
+      },
+      {
+        "date": "2026-12-06",
+        "reason": "stale_captured_at"
+      }
+    ],
+    "deduplicated": false,
+    "received_at": 1796603880
+  }
+}

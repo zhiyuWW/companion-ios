@@ -1,0 +1,4 @@
+{
+  "ok": false,
+  "message": "请求体无效：schema_version 必须为 1"
+}

@@ -1,0 +1,37 @@
+# 由 dsh-ledger-memory 追加
+# ── dsh-ledger-memory：记忆文件默认不进版本库（含用户原话 / 本机路径 / 私有项目名）──
+# ★ 要公开这些内容，请**显式删掉**下面这几行 —— 默认挡是因为泄露不可撤销。
+LEDGER.md
+DECISIONS.md
+JOURNAL.md
+GOALS.md
+LESSONS.md
+PRINCIPLES.md
+.dsh-ledger.json
+/decisions/
+/lessons/
+/goals/
+/_ledger-archive/
+/_ledger-log/
+/_stash/
+/_handoff/
+decisions
+lessons
+goals
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.build/
+*.ipa
+*.dSYM.zip
+
+# 由 dsh-ledger-memory 追加
+/companion-ios-ledger-memory/
+# 上游服务端源码（只读参考，101MB，AGPL-3.0-only，不进版本库）
+/vendor/
+
+# macOS & Python
+.DS_Store
+.pytest_cache/
+__pycache__/
+Scripts/.verify-*.sh

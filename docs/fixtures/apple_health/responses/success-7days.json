@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "data": {
+    "accepted": true,
+    "days_written": 7,
+    "days_rejected": [],
+    "deduplicated": false,
+    "received_at": 1796603880
+  }
+}

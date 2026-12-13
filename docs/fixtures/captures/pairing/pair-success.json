@@ -1,0 +1,176 @@
+{
+  "ok": true,
+  "data": {
+    "api_version": "1.0",
+    "paired": true,
+    "user_id": "100000001",
+    "connections": {
+      "owner": "astrbot_plugin_private_companion",
+      "execution_path": "v2_native",
+      "active_sessions": 1,
+      "devices": [
+        {
+          "device_name": "iPhone Demo Device",
+          "paired_at": 1796612752.108314,
+          "last_seen_at": 1796612752.108314,
+          "age_seconds": 0,
+          "online": true,
+          "reports": {}
+        }
+      ]
+    },
+    "reality": {
+      "available": true,
+      "enabled": true,
+      "camera_enabled": true,
+      "home_enabled": true,
+      "home_available": false,
+      "health_enabled": true,
+      "owner": "companion_v2",
+      "execution_path": "v2_native",
+      "managed_by_v2": true,
+      "users": 16,
+      "audio": {
+        "backend_available": false,
+        "backend": "not_scanned",
+        "error": "",
+        "devices": [
+          {
+            "id": "system_default",
+            "name": "跟随系统默认输出"
+          }
+        ],
+        "mode": "system_default",
+        "label": "跟随系统默认输出",
+        "selected_device_id": "system_default",
+        "selected_device_name": "跟随系统默认输出",
+        "selected_device_missing": false,
+        "playback_volume": 35,
+        "automatic_fallback": true,
+        "last_playback": {},
+        "device_management": false,
+        "camera_granted": false
+      },
+      "camera": {
+        "global_enabled": true,
+        "camera_index": 0,
+        "min_interval_seconds": 60,
+        "capture_timeout_seconds": 5,
+        "analysis_timeout_seconds": 25,
+        "proactive_curiosity_enabled": false,
+        "proactive_min_tier": 4,
+        "proactive_max_daily": 1,
+        "proactive_cooldown_minutes": 240,
+        "confirmation_command": "陪伴 现实触及 摄像头确认",
+        "backend": {
+          "available": true,
+          "backend": "opencv",
+          "version": "4.11.0",
+          "enumerator_available": true,
+          "error": ""
+        },
+        "devices": [],
+        "devices_scanned_at": 0,
+        "devices_error": "",
+        "boundary": "仅按明确任务读取单帧；可能发送给已配置视觉模型；不持续录像、不做人脸识别或情绪读脸；插件默认不保存原图。"
+      },
+      "mobile": {
+        "enabled": true,
+        "running": true,
+        "host": "gw-demo",
+        "port": 6322,
+        "pairing_configured": true,
+        "session_ttl_hours": 168,
+        "location_ttl_seconds": 900,
+        "allow_prompt_coordinates": false,
+        "amap_reverse_geocode_enabled": false,
+        "amap_api_key_configured": false,
+        "amap_cache_ttl_seconds": 1800,
+        "amap_request_timeout_seconds": 5.0,
+        "telemetry_enabled": true,
+        "telemetry_ttl_seconds": 3600,
+        "activity_enabled": true,
+        "activity_ttl_seconds": 900,
+        "active_sessions": 1,
+        "screen_upload_enabled": true
+      }
+    },
+    "location": {
+      "available": false,
+      "reason": "no_recent_location"
+    },
+    "device": {
+      "available": false,
+      "reason": "no_recent_device_status"
+    },
+    "activity": {
+      "available": false,
+      "reason": "no_recent_activity"
+    },
+    "telemetry": {
+      "available": false,
+      "reason": "no_recent_telemetry"
+    },
+    "screen": {
+      "available": true,
+      "streaming": false,
+      "online": false,
+      "last_report_at": null,
+      "age_seconds": null,
+      "reason": "no_recent_screen_heartbeat"
+    },
+    "together": {
+      "available": false,
+      "enabled": false,
+      "running": false,
+      "execution": "v2_native",
+      "ready": false,
+      "modes": [],
+      "reason": "mobile_status_pending",
+      "blockers": [
+        "V2 内置一起的房间服务尚未启用"
+      ],
+      "capabilities": {
+        "chat": {
+          "available": false
+        },
+        "work": {
+          "available": false
+        },
+        "novel": {
+          "available": false
+        },
+        "invite": {
+          "available": false
+        },
+        "join": {
+          "available": false
+        }
+      }
+    },
+    "games": {
+      "available": false,
+      "ready": false,
+      "blockers": [
+        "连接完成后同步游戏状态"
+      ],
+      "games": []
+    },
+    "capabilities": {
+      "room": false,
+      "call": false,
+      "watch": false,
+      "novel": false,
+      "work": false,
+      "invite": false,
+      "join": false,
+      "location": true,
+      "telemetry": true,
+      "activity": true,
+      "screen_upload": true,
+      "games": false
+    },
+    "session_token": "FAKEDEMOSESSIONTOKEN00000000000000000000000",
+    "session_expires_at": 1797217552.108314
+  }
+}

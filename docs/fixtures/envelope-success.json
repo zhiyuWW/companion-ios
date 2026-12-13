@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "data": {
+    "api_version": "1.0",
+    "paired": true,
+    "user_id": "user_demo_0001",
+    "location": {
+      "sharing": true,
+      "latitude": 31.2304,
+      "longitude": 121.4737,
+      "label": "示例位置",
+      "updated_at": 1799999999
+    },
+    "device": {
+      "device_name": "iPhone Demo",
+      "platform": "ios",
+      "app_state": "foreground",
+      "battery_percent": 82,
+      "charging": false,
+      "captured_at": 1799999998
+    },
+    "activity": {
+      "app_id": "com.example.demo",
+      "app_label": "示例应用",
+      "display_title": "示例标题",
+      "category": "productivity",
+      "app_state": "foreground",
+      "privacy_mode": "standard"
+    },
+    "together": {
+      "available": true,
+      "enabled": true,
+      "running": true,
+      "execution": "v2_native",
+      "ready": true,
+      "modes": [
+        "call",
+        "watch",
+        "novel",
+        "work"
+      ],
+      "reason": null,
+      "blockers": [],
+      "capabilities": {
+        "chat": {
+          "available": true
+        },
+        "invite": {
+          "available": true
+        }
+      }
+    },
+    "games": {
+      "available": true,
+      "ready": true,
+      "games": [
+        "tictactoe",
+        "gomoku"
+      ],
+      "blockers": []
+    },
+    "capabilities": {
+      "room": true,
+      "call": true,
+      "watch": true,
+      "novel": true,
+      "work": true,
+      "invite": true,
+      "join": true,
+      "location": true,
+      "telemetry": true,
+      "activity": true,
+      "screen_upload": true,
+      "games": true
+    },
+    "connections": {
+      "unknown": true
+    },
+    "reality": {
+      "nested": {
+        "x": 1
+      }
+    },
+    "telemetry": {}
+  },
+  "message": null,
+  "code": null,
+  "uncertain": false,
+  "unknown_top_level": {
+    "ignored": true
+  }
+}

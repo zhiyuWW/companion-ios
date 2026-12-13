@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "data": {
+    "room_id": "room_demo_0001",
+    "url": "http://demo-gateway:6322/room/demo-ticket"
+  },
+  "message": "房间状态暂未同步",
+  "code": "mobile_together_result_unknown",
+  "uncertain": true
+}

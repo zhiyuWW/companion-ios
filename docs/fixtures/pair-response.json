@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "data": {
+    "session_token": "sess_demo_FAKE_DO_NOT_USE_0001",
+    "session_expires_at": 1799999999,
+    "device_id": "ios-demo0001",
+    "user_id": "user_demo_0001",
+    "api_version": "1.0",
+    "role_name": "演示角色",
+    "paired": true,
+    "together": {
+      "available": true,
+      "enabled": true,
+      "running": false,
+      "execution": "v1_proxy",
+      "ready": true,
+      "modes": [
+        "call"
+      ],
+      "reason": null,
+      "blockers": [],
+      "capabilities": {}
+    },
+    "games": {
+      "available": false,
+      "ready": false,
+      "games": [],
+      "blockers": [
+        "not_configured"
+      ]
+    },
+    "capabilities": {
+      "room": true,
+      "call": true,
+      "games": false
+    }
+  },
+  "message": null,
+  "code": null,
+  "uncertain": false
+}
