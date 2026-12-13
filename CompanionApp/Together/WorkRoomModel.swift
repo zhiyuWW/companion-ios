@@ -678,6 +678,7 @@ final class WorkRoomModel {
                 action: "latest_frame",
                 payload: [
                     "since_seq": .int(force ? 0 : cuaFrameSeq),
+                    "force": .bool(force),
                 ]
             )
             guard case .object(let result)? = resp.result else { return }
@@ -1100,11 +1101,14 @@ final class WorkRoomModel {
         }
     }
 
-    private static func isPCControlIntent(_ text: String) -> Bool {
+    private func isPCControlIntent(_ text: String) -> Bool {
         let lower = text.lowercased()
         let hasPC = lower.contains("电脑") || lower.contains("桌面") || lower.contains("mac") || lower.contains("pc")
-        let hasAction = lower.contains("打开") || lower.contains("启动") || lower.contains("切到") || lower.contains("看看屏幕") || lower.contains("截屏") || lower.contains("帮我开")
-        return hasPC && hasAction
+        let hasAction = lower.contains("打开") || lower.contains("启动") || lower.contains("切到") || lower.contains("看看屏幕") || lower.contains("截屏") || lower.contains("帮我开") || lower.contains("进入微信") || lower.contains("点那个") || lower.contains("点击") || lower.contains("点一下")
+        if hasPC && hasAction { return true }
+        // CUA 舞台展开或刚操作过电脑时，用户补充点击/进入等跟进指令也继续路由到 CUA
+        if (stageMode == .cuaScreen || isCUAActive) && hasAction { return true }
+        return false
     }
 
     /// 通过纯 CEP 透传 `POST /ext/pc_companion/dispatch_task` 在电脑端执行操作并自动展开实时画面。
@@ -1162,7 +1166,7 @@ final class WorkRoomModel {
             thumbnail: attachment?.thumbnail,
             mediaBadge: attachment?.isVideo == true ? attachment?.label : nil
         )
-        if attachment == nil && isPCCompanionAvailable && Self.isPCControlIntent(sendText) {
+        if attachment == nil && isPCCompanionAvailable && isPCControlIntent(sendText) {
             await dispatchPCCompanionTask(sendText)
             return
         }
